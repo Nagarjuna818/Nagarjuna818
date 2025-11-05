@@ -2,7 +2,7 @@
 
 **Software Engineer | Java Full-Stack Developer | Cloud-Native Systems Enthusiast**
 
-I’m Nagarjuna, a Full-Stack/Backend engineer with 5+ years building secure, scalable, cloud-native applications across banking and fintech. I specialize in **Java 17, Spring Boot 3.x, Kafka, and React/Angular**, and I deploy to **AWS/GCP/Azure** with CI/CD. I thrive in Agile teams, own features end-to-end, and love solving backend performance challenges while crafting clean, accessible UIs.
+I’m Nagarjuna, a Full-Stack/Backend engineer with 5 years building secure, scalable, cloud-native applications across banking and fintech. I specialize in **Java 17, Spring Boot 3.x, Kafka, and React/Angular**, and I deploy to **AWS/GCP/Azure** with CI/CD. I thrive in Agile teams, own features end-to-end, and love solving backend performance challenges while crafting clean, accessible UIs.
 
 ---
 
