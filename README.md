@@ -21,14 +21,14 @@ I’m Nagarjuna, a Full-Stack/Backend engineer with 5 years building secure, sca
 ---
 
 ## 🏢 Experience (high level)
-- **Java Full-Stack Engineer – Redwood Credit Union** (May 2024 – Present)  
+- **Java Full-Stack Developer – Walmart Global Tech** (Feb 2026 – Present)  
+  Develop scalable, modular supply-chain applications using React, TypeScript, JavaScript, and Redux, delivering dashboard experiences for quote and    transportation data across fulfillment workflows serving 5+ regional teams and 200+ internal users.
+- **Java Full-Stack Engineer – Redwood Credit Union** (May 2024 – Jan 2026)  
   Built/maintained Java + Spring Boot apps and REST APIs; AWS EKS deployments; performance tuning and QA readiness.
 - **Software Engineer – Comerica Bank** (Dec 2022 – Feb 2024)  
   Enterprise Java apps with Spring MVC/JSP/Oracle; responsive UIs; unit/integration testing; AWS support.
 - **Full-Stack Java Developer – PwC Acceleration Center (Goldman Sachs)** (Aug 2021 – Aug 2022)  
   Spring Boot + Hibernate; REST/SOAP integrations; Maven/Jenkins CI/CD; SQL procedures.  
-- **Java Developer – Allstate** (Jun 2020 – Jun 2021)  
-  Spring Boot apps; GraphQL/REST; performance troubleshooting; QA and production support.
 
 ---
 
@@ -56,7 +56,7 @@ AWS Solutions Architect – Associate • Azure Developer – Associate • Deep
 ## 📫 Connect with Me
 - **LinkedIn:** https://www.linkedin.com/in/nagarjunagujjula/
 - **GitHub:**  https://github.com/Nagarjuna818
-- **Email:**   nagarjunagujjula2907@gmail.com
+- **Email:**   n29gujjula@gmail.com
 
 ---
 
